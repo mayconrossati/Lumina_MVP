@@ -1,7 +1,7 @@
-streamlit==1.32.0
-pandas==2.2.1
-plotly==5.19.0
-sqlalchemy
+streamlit
+pandas
+plotly
+SQLAlchemy
 requests
 scikit-learn
 eth-account
